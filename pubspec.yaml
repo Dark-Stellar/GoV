@@ -1,3 +1,9 @@
+# Fact check:
+# 1. Read by: Flutter pub get / Dart compiler / package manager.
+# 2. Effect of change: Adds http package dependency for Overpass API network requests.
+# 3. No secrets are written in plain text.
+# 4. User instruction: "there is no database and find station is not wroking fix that" / "yer based on current location"
+
 name: gov
 description: "GoV - Vehicle expense tracking for Bangladeshi car owners"
 publish_to: 'none'
@@ -26,6 +32,7 @@ dependencies:
 
   # Backend - Supabase
   supabase_flutter: ^2.3.4
+  http: ^1.2.0
 
   # Auth
   google_sign_in: ^6.2.1
